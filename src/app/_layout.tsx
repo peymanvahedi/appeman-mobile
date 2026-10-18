@@ -1,18 +1,36 @@
-import { DarkTheme, DefaultTheme, ThemeProvider } from 'expo-router';
-import * as SplashScreen from 'expo-splash-screen';
-import { useColorScheme } from 'react-native';
+import { Stack } from 'expo-router';
+import { Platform } from 'react-native';
+import React, { useEffect } from 'react';
 
-import { AnimatedSplashOverlay } from '@/components/animated-icon';
-import AppTabs from '@/components/app-tabs';
+export default function RootLayout() {
+  useEffect(() => {
+    if (Platform.OS === 'web' && typeof document !== 'undefined') {
+      const style = document.createElement('style');
+      style.textContent = `
+        @font-face {
+          font-family: 'Vazir';
+          src: url('/fonts/Vazir.woff2') format('woff2');
+          font-weight: normal;
+        }
+        @font-face {
+          font-family: 'Vazir';
+          src: url('/fonts/Vazir-Bold.woff2') format('woff2');
+          font-weight: bold;
+        }
+        @font-face {
+          font-family: 'Vazir';
+          src: url('/fonts/Vazir-Medium.woff2') format('woff2');
+          font-weight: 500;
+        }
+        * {
+          font-family: 'Vazir', system-ui, -apple-system, sans-serif !important;
+        }
+      `;
+      document.head.appendChild(style);
+    }
+  }, []);
 
-SplashScreen.preventAutoHideAsync();
-
-export default function TabLayout() {
-  const colorScheme = useColorScheme();
   return (
-    <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
-      <AnimatedSplashOverlay />
-      <AppTabs />
-    </ThemeProvider>
+    <Stack screenOptions={{ headerShown: false }} />
   );
 }

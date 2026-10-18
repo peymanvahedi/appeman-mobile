@@ -1,0 +1,117 @@
+nohup: ignoring input
+Node.js (v20.20.2) is outdated and unsupported. Please update to a newer Node.js LTS version (required: >=22.13.0)
+Go to: https://nodejs.org/en/download
+
+Starting project at /var/www/appeman-mobile
+Using src/app as the root directory for Expo Router.
+Starting Metro Bundler
+
+Waiting on http://localhost:3005
+
+Logs for your project will appear below.
+λ Bundled 18613ms node_modules/expo/node_modules/@expo/cli/node_modules/@expo/router-server/node/render.js (1251 modules)
+λ Bundled 4075ms node_modules/expo/node_modules/@expo/cli/node_modules/@expo/router-server/node/render.js (1 module)
+λ Bundled 110ms node_modules/expo/node_modules/@expo/cli/node_modules/@expo/router-server/node/render.js (1 module)
+λ Bundled 105ms node_modules/expo/node_modules/@expo/cli/node_modules/@expo/router-server/node/render.js (1 module)
+Web Bundled 19928ms node_modules/expo-router/entry.js (822 modules)
+Web Bundled 20025ms node_modules/expo-router/entry.js (1 module)
+Web Bundled 6637ms node_modules/expo-router/entry.js (1 module)
+Web Bundled 5304ms node_modules/expo-router/entry.js (1 module)
+λ Bundled 1067ms src/app/index.tsx (36 modules)
+λ Bundled 1054ms src/app/index.tsx (1 module)
+λ Bundled 992ms src/app/index.tsx (1 module)
+λ Bundled 931ms src/app/index.tsx (1 module)
+
+Metro error: This operation was aborted
+
+Code: http.js
+[0m [90m 103 |[39m         [36mif[39m ([33m![39mres[33m.[39mwritableEnded) {
+ [90m 104 |[39m             [36mif[39m ([33m![39mcontroller[33m.[39msignal[33m.[39maborted) {
+[31m[1m>[22m[39m[90m 105 |[39m                 controller[33m.[39mabort()[33m;[39m
+ [90m     |[39m                            [31m[1m^[22m[39m
+ [90m 106 |[39m             }
+ [90m 107 |[39m             [36mif[39m ([33m![39mreq[33m.[39mdestroyed) {
+ [90m 108 |[39m                 req[33m.[39mdestroy()[33m;[39m[0m
+Call Stack
+  new DOMException (node:internal/per_context/domexception)
+  AbortController.abort (node:internal/abort_controller)
+  ServerResponse.<anonymous> (node_modules/expo-server/build/cjs/vendor/http.js:105:28)
+  Object.onceWrapper (node:events)
+  ServerResponse.emit (node:events)
+  emitCloseNT (node:_http_server)
+  Socket.onServerResponseClose (node:_http_server)
+  Socket.emit (node:events)
+  TCP.<anonymous> (node:net)
+  TCP.callbackTrampoline (node:internal/async_hooks)
+
+Metro error: This operation was aborted
+
+Code: http.js
+[0m [90m 103 |[39m         [36mif[39m ([33m![39mres[33m.[39mwritableEnded) {
+ [90m 104 |[39m             [36mif[39m ([33m![39mcontroller[33m.[39msignal[33m.[39maborted) {
+[31m[1m>[22m[39m[90m 105 |[39m                 controller[33m.[39mabort()[33m;[39m
+ [90m     |[39m                            [31m[1m^[22m[39m
+ [90m 106 |[39m             }
+ [90m 107 |[39m             [36mif[39m ([33m![39mreq[33m.[39mdestroyed) {
+ [90m 108 |[39m                 req[33m.[39mdestroy()[33m;[39m[0m
+Call Stack
+  new DOMException (node:internal/per_context/domexception)
+  AbortController.abort (node:internal/abort_controller)
+  ServerResponse.<anonymous> (node_modules/expo-server/build/cjs/vendor/http.js:105:28)
+  Object.onceWrapper (node:events)
+  ServerResponse.emit (node:events)
+  emitCloseNT (node:_http_server)
+  Socket.onServerResponseClose (node:_http_server)
+  Socket.emit (node:events)
+  TCP.<anonymous> (node:net)
+  TCP.callbackTrampoline (node:internal/async_hooks)
+
+Metro error: This operation was aborted
+
+Code: http.js
+[0m [90m 103 |[39m         [36mif[39m ([33m![39mres[33m.[39mwritableEnded) {
+ [90m 104 |[39m             [36mif[39m ([33m![39mcontroller[33m.[39msignal[33m.[39maborted) {
+[31m[1m>[22m[39m[90m 105 |[39m                 controller[33m.[39mabort()[33m;[39m
+ [90m     |[39m                            [31m[1m^[22m[39m
+ [90m 106 |[39m             }
+ [90m 107 |[39m             [36mif[39m ([33m![39mreq[33m.[39mdestroyed) {
+ [90m 108 |[39m                 req[33m.[39mdestroy()[33m;[39m[0m
+Call Stack
+  new DOMException (node:internal/per_context/domexception)
+  AbortController.abort (node:internal/abort_controller)
+  ServerResponse.<anonymous> (node_modules/expo-server/build/cjs/vendor/http.js:105:28)
+  Object.onceWrapper (node:events)
+  ServerResponse.emit (node:events)
+  emitCloseNT (node:_http_server)
+  Socket.onServerResponseClose (node:_http_server)
+  Socket.emit (node:events)
+  TCP.<anonymous> (node:net)
+  TCP.callbackTrampoline (node:internal/async_hooks)
+No apps connected. Sending "sendDevCommand" to all React Native apps failed. Make sure your app is running in the simulator or on a phone connected via USB.
+Web Bundled 16856ms node_modules/expo-router/entry.js (822 modules)
+Web Bundled 39ms node_modules/expo-router/entry.js (1 module)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web  LOG  Running application "main" with appParams: {"hydrate": true, "rootTag": "#root"}
+Web Bundled 1467ms src/app/_layout.tsx (728 modules)
+Web Bundled 309ms src/app/index.tsx (125 modules)
+λ Bundled 169ms node_modules/expo/node_modules/@expo/cli/node_modules/@expo/router-server/node/render.js (1 module)
+Web Bundled 183ms node_modules/expo-router/entry.js (1 module)
+λ Bundled 7ms src/app/index.tsx (1 module)
+λ Bundled 98ms node_modules/expo/node_modules/@expo/cli/node_modules/@expo/router-server/node/render.js (1 module)
+Web Bundled 49ms node_modules/expo-router/entry.js (1 module)
+λ Bundled 4ms src/app/index.tsx (1 module)
+Web Bundled 57ms node_modules/expo-router/entry.js (1 module)
+Web Bundled 57ms node_modules/expo-router/entry.js (1 module)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web  LOG  Running application "main" with appParams: {"hydrate": true, "rootTag": "#root"}
+Web Bundled 43ms src/app/_layout.tsx (1 module)
+Web Bundled 8ms src/app/index.tsx (1 module)
+λ Bundled 437ms node_modules/expo/node_modules/@expo/cli/node_modules/@expo/router-server/node/render.js (1 module)
+Web Bundled 62ms node_modules/expo-router/entry.js (1 module)
+λ Bundled 93ms src/app/index.tsx (1 module)
+Web Bundled 56ms node_modules/expo-router/entry.js (1 module)
+Web Bundled 38ms node_modules/expo-router/entry.js (1 module)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web  LOG  Running application "main" with appParams: {"hydrate": true, "rootTag": "#root"}
+Web Bundled 49ms src/app/_layout.tsx (1 module)
+Web Bundled 8ms src/app/index.tsx (1 module)
