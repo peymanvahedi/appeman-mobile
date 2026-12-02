@@ -41,3 +41,11 @@ example
 # generated native folders
 /ios
 /android
+
+# Security and backups
+.env
+.env.*
+*.log
+*.backup-*
+*.keystore
+*.bak
